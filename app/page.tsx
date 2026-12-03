@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { content, whatsappLink } from "@/content";
 
 export default function Home() {
@@ -23,6 +24,20 @@ export default function Home() {
             <p className="mt-2 text-sm">{s.desc}</p>
           </div>
         ))}
+      </section>
+
+      <section className="mx-auto max-w-5xl px-6 py-16">
+        <h2 className="mb-10 text-center text-3xl font-bold">Our Work</h2>
+        <div className="grid grid-cols-2 gap-4 md:grid-cols-3">
+          {content.gallery.map((g) => (
+            <div key={g.image} className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-[#e9e1d6]">
+              <Image src={g.image} alt={g.caption} fill sizes="(min-width: 768px) 33vw, 50vw" className="object-cover" />
+              <p className="absolute bottom-0 w-full bg-black/40 p-2 text-center text-xs text-white">
+                {g.caption}
+              </p>
+            </div>
+          ))}
+        </div>
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16">
@@ -63,6 +78,10 @@ export default function Home() {
           </details>
         ))}
       </section>
+
+      <footer className="bg-[#2B2B2B] py-10 text-center text-sm text-white">
+        {content.businessName} · {content.city}
+      </footer>
 
       <a
         href={whatsappLink()}

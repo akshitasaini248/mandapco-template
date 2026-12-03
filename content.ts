@@ -2,6 +2,14 @@ export const content = {
   businessName: "MandapCo",
   tagline: "Hum shaadiyon ko yaadon mein badalte hain",
   city: "Jaipur",
+   gallery: [
+    { image: "/gallery/1.jpg", caption: "Royal mandap, Jaipur" },
+    { image: "/gallery/2.jpg", caption: "Floral entrance" },
+    { image: "/gallery/3.jpg", caption: "Sangeet stage" },
+    { image: "/gallery/4.jpg", caption: "Mehndi setup" },
+    { image: "/gallery/5.jpg", caption: "Lighting décor" },
+    { image: "/gallery/6.jpg", caption: "Destination wedding" },
+  ],
   whatsappNumber: "918955604950",
   whatsappMessage: "Namaste! Mujhe apni shaadi ke décor ke liye free quote chahiye.",
 
