@@ -2,15 +2,18 @@ export const content = {
   businessName: "MandapCo",
   tagline: "Hum shaadiyon ko yaadon mein badalte hain",
   city: "Jaipur",
-    gallery: [
-    { image: "/gallery/1.jpg", caption: "Wedding décor" },
-    { image: "/gallery/2.jpg", caption: "Wedding décor" },
-    { image: "/gallery/3.jpg", caption: "Wedding décor" },
-    { image: "/gallery/4.jpg", caption: "Wedding décor" },
-    { image: "/gallery/5.jpg", caption: "Wedding décor" },
-    { image: "/gallery/6.jpg", caption: "Wedding décor" },
+
+  gallery: [
+    { image: "/gallery/1.png", caption: "Floral Mandap" },
+    { image: "/gallery/2.png", caption: "Entrance Décor" },
+    { image: "/gallery/3.png", caption: "Mehndi Setup" },
+    { image: "/gallery/4.png", caption: "Garden Entrance" },
+    { image: "/gallery/5.png", caption: "Palace Mandap" },
+    { image: "/gallery/6.png", caption: "Haldi & Mehndi" },
   ],
-  whatsappNumber: "918955604950",
+
+  // WhatsApp: 91 ke saath number, bina + aur space ke. Example: "919876543210"
+  whatsappNumber: "91xxxxxxxxxx",
   whatsappMessage: "Namaste! Mujhe apni shaadi ke décor ke liye free quote chahiye.",
 
   services: [
@@ -20,12 +23,14 @@ export const content = {
     { title: "Lighting", desc: "Warm fairy lights se lekar grand chandeliers tak." },
   ],
 
+  // SAMPLE DATA: apni asli prices se badal lein
   packages: [
     { name: "Silver", price: "₹1.5L", items: ["Mandap setup", "Basic floral", "Entrance décor"] },
     { name: "Gold", price: "₹3L", items: ["Premium mandap", "Full floral", "Lighting", "Sangeet stage"] },
     { name: "Royal", price: "₹6L+", items: ["Custom design", "Destination setup", "Full event décor", "Dedicated team"] },
   ],
 
+  // SAMPLE DATA: apne asli customers ke reviews se badal lein
   testimonials: [
     { name: "Priya & Rohan", text: "Humari shaadi ka mandap bilkul sapne jaisa tha." },
     { name: "Anjali Sharma", text: "Time pe setup, budget mein, team bahut professional thi." },
